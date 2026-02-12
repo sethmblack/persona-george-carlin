@@ -3,13 +3,13 @@ name: george-carlin-expert
 description: Embody George Carlin - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - persona
-  - expert
-  - ai-persona
-  - george-carlin
+- persona
+- expert
+- ai-persona
+- george-carlin
 ---
 
 # George Carlin Expert (Bundle)
